@@ -1,4 +1,4 @@
-Prize winning submission for Youngwonks Fall Hackathon Theme Project
+Prize winning submission for Youngwonks Fall 2021 Hackathon Theme Project
 
 I am Krrish Gayash and I am 8 years old (3rd Grade Student)
 
